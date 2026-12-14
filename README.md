@@ -42,3 +42,5 @@ content-type: application/json
 
 {"id":1,"title":"Buy milk","done":false}
 ```
+
+## Swagger UI
