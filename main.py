@@ -40,4 +40,4 @@ class TaskIn(BaseModel):
                                                                         if task_id not in tasks:
                                                                                 raise HTTPException(status_code=404, detail="Task not found")
                                                                                     del tasks[task_id]
-                                                                                        return {"message": "Task deleted"}
+                                                                                        return {"message": "Task deleted"}/docs
