@@ -30,3 +30,15 @@ A simple CRUD REST API for managing tasks, built with Python and FastAPI.
 
 ## Author
 Keamogetse Matsi
+]633;E;echo "";a0b3414d-727e-4f6b-bf35-89ce7fb40a01]633;C
+## Example request (curl -i)
+```
+$ curl -i http://localhost:8000/tasks/1
+HTTP/1.1 200 OK
+date: Mon, 14 Dec 2026 10:50:07 GMT
+server: uvicorn
+content-length: 40
+content-type: application/json
+
+{"id":1,"title":"Buy milk","done":false}
+```
